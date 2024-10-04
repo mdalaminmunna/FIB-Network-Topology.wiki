@@ -28,7 +28,7 @@ Install some dependencies:
 sudo apt update
 sudo apt install iproute2 -y
 sudo apt install net-tools
-sudo apt iputils-ping -y
+sudo apt install iputils-ping -y
 sudo apt install vim -y
 sudo apt install make -y
 ```
